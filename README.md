@@ -1,0 +1,1 @@
+# ecr-golden-path
