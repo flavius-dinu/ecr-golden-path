@@ -23,3 +23,9 @@ variable "force_destroy" {
   type        = bool
   default     = false
 }
+
+variable "image_retention_count" {
+  description = "Number of images to keep in the ECR repository."
+  type        = number
+  default     = 50
+}
